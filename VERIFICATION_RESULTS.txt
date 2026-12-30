@@ -1,0 +1,8 @@
+WorkBalance 11.0 | com.workbalance.app
+Gradle 8.9, Android Gradle Plugin 8.7.3, SDK 34
+Clean assembleDebug and testDebugUnitTest passed. All 40 tasks executed.
+Build used a local mirror of dependencies. The distributed project uses Google Maven and Maven Central.
+Android resource linking, Java compilation, DEX packaging, APK signature v2 verification and zip alignment passed.
+11 Robolectric tests passed on API 34, zero skipped, zero failures.
+Coverage includes role sign-in and rendering, directory profiles, scoped search, eligibility, refusal and reopening, automatic splitting, team consent and final approval, pay, database reopen, backup integrity and empty-file recovery.
+The screenshots are test renders at 360 x 760. No hardware or live emulator session was available. The original device exception could not be reproduced independently. The tests do not certify every website interaction or recovery of corrupt files.

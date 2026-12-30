@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <include layout="@layout/header_bar" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            style="@style/Block"
+            android:padding="@dimen/space_16">
+            <LinearLayout
+                style="@style/Block"
+                android:background="@drawable/card"
+                android:padding="@dimen/space_16">
+                <TextView
+                    style="@style/Label"
+                    android:paddingTop="0dp"
+                    android:text="@string/feedback_heading"
+                    android:textSize="@dimen/text_18"
+                    android:textStyle="bold" />
+                <TextView
+                    style="@style/Label"
+                    android:text="@string/feedback_rating" />
+                <RatingBar
+                    android:id="@+id/feedback_rating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:numStars="5"
+                    android:stepSize="1"
+                    android:rating="4" />
+                <EditText
+                    android:id="@+id/feedback_message"
+                    style="@style/Field"
+                    android:hint="@string/feedback_hint"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:minLines="3"
+                    android:gravity="top" />
+                <Button
+                    android:id="@+id/feedback_send"
+                    style="@style/Action"
+                    android:text="@string/feedback_send" />
+            </LinearLayout>
+            <TextView
+                style="@style/Section"
+                android:text="@string/feedback_recent" />
+            <TextView
+                android:id="@+id/feedback_empty"
+                style="@style/Label"
+                android:text="@string/feedback_empty"
+                android:textColor="@color/muted" />
+            <LinearLayout
+                android:id="@+id/feedback_list"
+                style="@style/Block" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,5 @@
+WorkBalance 16.0 | V16: A2 sign-up and submission-readiness update.
+Added an employee Sign Up action on the existing role-selection screen and a validated SignUpActivity. Registration creates the staff row and Employee account row in one SQLite transaction, stores a SharedPreferences session, and returns to the existing app flow. Existing sign-in screen and role-based navigation are retained. Updated Lab coverage and README with sign-up and Firebase setup requirements.
+SQLite main CRUD remains: create/update in Coverage.profile(), read in the RecyclerView directory and employee detail screen, and delete behind AlertDialog via EmployeeDao.delete(). The employee record includes name, title, department, skills, capacity and regular hours.
+Important: the included google-services.json contains placeholder demo credentials. Firebase Labs 9–12 require the student's real Firebase configuration and enabled Auth, Firestore and Realtime Database services.
+Build verification could not run in this environment because Gradle 8.9 could not be downloaded (network DNS unavailable).

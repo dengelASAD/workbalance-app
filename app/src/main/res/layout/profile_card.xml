@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Block"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/card"
+    android:padding="@dimen/space_16">
+    <ImageView
+        android:id="@+id/profile_avatar"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:src="@drawable/ic_person"
+        android:contentDescription="@string/employee_photo" />
+    <LinearLayout
+        style="@style/Block"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:paddingStart="@dimen/space_16">
+        <TextView
+            android:id="@+id/profile_name"
+            style="@style/Label"
+            android:paddingTop="0dp"
+            android:textSize="@dimen/text_18"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/profile_role"
+            style="@style/Small" />
+        <TextView
+            android:id="@+id/profile_email"
+            style="@style/Small" />
+    </LinearLayout>
+</LinearLayout>

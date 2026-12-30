@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- One colour theme for the whole app. Material Components bridge keeps the existing Button/EditText look. -->
+    <style
+        name="Theme.WorkBalance.Base"
+        parent="Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="viewInflaterClass">androidx.appcompat.app.AppCompatViewInflater</item>
+        <item name="colorPrimary">@color/wb_teal</item>
+        <item name="colorPrimaryDark">@color/wb_navy</item>
+        <item name="colorSecondary">@color/wb_teal</item>
+        <item name="colorOnPrimary">@color/wb_white</item>
+        <item name="colorSurface">@color/wb_white</item>
+        <item name="colorError">@color/rose</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/wb_teal</item>
+        <item name="android:statusBarColor">@color/wb_navy</item>
+        <item name="android:navigationBarColor">@color/wb_navy</item>
+        <item name="android:windowBackground">@color/wb_surface</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style
+        name="Theme.WorkBalance"
+        parent="@style/Theme.WorkBalance.Base" />
+    <style
+        name="Theme.WorkBalance.Splash"
+        parent="@style/Theme.WorkBalance.Base">
+        <item name="android:windowBackground">@color/auth_start</item>
+    </style>
+</resources>

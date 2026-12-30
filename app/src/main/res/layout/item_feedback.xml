@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_8"
+    app:cardBackgroundColor="@color/wb_white"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="1dp">
+    <LinearLayout
+        style="@style/Block"
+        android:padding="@dimen/space_14">
+        <TextView
+            android:id="@+id/fb_head"
+            style="@style/Label"
+            android:paddingTop="0dp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/fb_body"
+            style="@style/Label" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

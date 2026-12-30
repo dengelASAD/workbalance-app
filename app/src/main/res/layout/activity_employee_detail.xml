@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <include layout="@layout/header_bar" />
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout
+            style="@style/Block"
+            android:padding="@dimen/space_16">
+            <LinearLayout
+                style="@style/Block"
+                android:background="@drawable/card"
+                android:gravity="center_horizontal"
+                android:padding="@dimen/space_16">
+                <ImageView
+                    android:id="@+id/detail_avatar"
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:src="@drawable/ic_person"
+                    android:contentDescription="@string/employee_photo" />
+                <TextView
+                    android:id="@+id/detail_name"
+                    style="@style/Section"
+                    android:gravity="center" />
+                <TextView
+                    android:id="@+id/detail_title"
+                    style="@style/Small"
+                    android:gravity="center" />
+                <TextView
+                    android:id="@+id/detail_status"
+                    style="@style/Label"
+                    android:gravity="center"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            <LinearLayout
+                style="@style/Block"
+                android:background="@drawable/card"
+                android:layout_marginTop="@dimen/space_12"
+                android:padding="@dimen/space_16">
+                <TextView
+                    style="@style/Label"
+                    android:paddingTop="0dp"
+                    android:text="@string/details"
+                    android:textSize="@dimen/text_18"
+                    android:textStyle="bold" />
+                <TextView
+                    android:id="@+id/detail_body"
+                    style="@style/Label" />
+            </LinearLayout>
+            <Button
+                android:id="@+id/detail_edit"
+                style="@style/Action"
+                android:text="@string/edit_employee" />
+            <Button
+                android:id="@+id/detail_delete"
+                style="@style/Action"
+                android:backgroundTint="@color/danger"
+                android:text="@string/delete_employee" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

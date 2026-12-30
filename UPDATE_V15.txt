@@ -1,0 +1,4 @@
+V15: Lab 1-12 coverage update.
+Added: animated splash with wave header and adaptive launcher icon; BottomNavigationView with five fragments; employee CardView list, detail screen via Intent, delete with AlertDialog (SQLite CRUD now complete); Profile & settings tab with SharedPreferences (stay signed in, confirm sign-out) and saved session; Glide online avatars; Firebase Authentication (accounts register on first sign-in, no sign-up screen), Firestore profiles with live snapshot listener, search, sort and full CRUD; Realtime Database feedback and activity log; inline field validation and Toast feedback; Material theme bridge, INTERNET permission, version 15.0.
+Replace app/google-services.json with your own Firebase file before using cloud features.
+Not run: Gradle build, Robolectric tests and emulator (no Android SDK available when this update was prepared). Java syntax, XML well-formedness and resource references were checked.

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/employee_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_12"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground"
+    app:cardBackgroundColor="@color/wb_white"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="2dp">
+    <LinearLayout
+        style="@style/Block"
+        android:padding="@dimen/space_16">
+        <LinearLayout
+            style="@style/Horizontal"
+            android:gravity="center_vertical">
+            <ImageView
+                android:id="@+id/avatar"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_person"
+                android:contentDescription="@string/employee_photo" />
+            <TextView
+                android:id="@+id/heading"
+                style="@style/Label"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:paddingTop="0dp"
+                android:paddingBottom="0dp"
+                android:paddingStart="@dimen/space_12"
+                android:textSize="@dimen/text_18"
+                android:textStyle="bold" />
+        </LinearLayout>
+        <TextView
+            style="@style/Label"
+            android:id="@+id/details" />
+        <LinearLayout
+            style="@style/Block"
+            android:orientation="horizontal">
+            <Button
+                style="@style/RowButton"
+                android:id="@+id/edit_employee"
+                android:text="@string/edit" />
+            <Button
+                style="@style/RowButton"
+                android:id="@+id/change_status"
+                android:text="@string/status" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
